@@ -1,45 +1,48 @@
-# ☕ KopiPay Web3 - Marketplace Kopi Terdesentralisasi
+# ☕ KopiPay Web3 - Decentralized Coffee Marketplace
 
-Marketplace kopi modern yang terdesentralisasi yang dibangun di blockchain Ethereum, menampilkan pembayaran Web3, smart contract, dan antarmuka pengguna yang indah.
+[![English](https://img.shields.io/badge/English-README-blue.svg)](README.md)
+[![Bahasa Indonesia](https://img.shields.io/badge/Bahasa%20Indonesia-README-red.svg)](README-ID.md)
 
-## 🌟 Fitur Utama
+A modern, decentralized coffee marketplace built on Ethereum blockchain, featuring Web3 payments, smart contracts, and a beautiful user interface.
 
-- **🛒 Marketplace Terdesentralisasi**: Beli dan jual produk kopi menggunakan Ethereum
-- **💳 Pembayaran Web3**: Transaksi blockchain langsung dengan integrasi MetaMask
-- **🔒 Smart Contract**: Transaksi aman yang didukung oleh smart contract Solidity
-- **🎨 UI Modern**: Desain yang indah dengan efek glass morphism dan animasi
-- **📱 Mobile-First**: Dioptimalkan untuk semua perangkat
-- **⚡ Real-time**: Status transaksi langsung dan konfirmasi blockchain
-- **🔍 Filter Canggih**: Cari dan filter produk berdasarkan kategori, harga, dan lainnya
+## 🌟 Features
 
-## 🏗️ Arsitektur
+- **🛒 Decentralized Marketplace**: Buy and sell coffee products using Ethereum
+- **💳 Web3 Payments**: Direct blockchain transactions with MetaMask integration
+- **🔒 Smart Contracts**: Secure transactions powered by Solidity smart contracts
+- **🎨 Modern UI**: Beautiful, responsive design with glass morphism effects
+- **📱 Mobile-First**: Optimized for all devices
+- **⚡ Real-time**: Live transaction status and blockchain confirmations
+- **🔍 Advanced Filtering**: Search and filter products by category, price, and more
+
+## 🏗️ Architecture
 
 ### Frontend (Next.js + React)
-- **Framework**: Next.js 13+ dengan App Router
-- **Styling**: Tailwind CSS dengan sistem desain kustom
-- **Web3**: ethers.js untuk interaksi blockchain
-- **Komponen UI**: Komponen kustom dengan animasi
+- **Framework**: Next.js 13+ with App Router
+- **Styling**: Tailwind CSS with custom design system
+- **Web3**: ethers.js for blockchain interactions
+- **UI Components**: Custom components with animations
 
-### Backend (Dukungan Multi-bahasa)
-- **Laravel (PHP)**: API RESTful untuk manajemen produk
-- **Go**: Pemrosesan transaksi berperforma tinggi
-- **Database**: Dukungan MySQL/PostgreSQL
+### Backend (Multi-language Support)
+- **Laravel (PHP)**: RESTful API for product management
+- **Go**: High-performance transaction processing
+- **Database**: MySQL/PostgreSQL support
 
-### Smart Contract (Solidity)
+### Smart Contracts (Solidity)
 - **Network**: Ethereum Sepolia testnet
-- **Framework**: Hardhat untuk pengembangan dan testing
-- **Fitur**: Listing produk, pembayaran aman, pelacakan transaksi
+- **Framework**: Hardhat for development and testing
+- **Features**: Product listings, secure payments, transaction tracking
 
-## 🚀 Panduan Instalasi Cepat
+## 🚀 Quick Start
 
-### Prasyarat
+### Prerequisites
 - Node.js 18+
-- Ekstensi browser MetaMask
+- MetaMask browser extension
 - Git
 
-### Instalasi
+### Installation
 
-1. **Clone repository**
+1. **Clone the repository**
    ```bash
    git clone https://github.com/agungzippo/kopipay-web3.git
    cd kopipay-web3
@@ -51,94 +54,96 @@ Marketplace kopi modern yang terdesentralisasi yang dibangun di blockchain Ether
    cd frontend
    npm install
 
-   # Smart Contract
+   # Smart Contracts
    cd ../smart-contracts
    npm install
 
-   # Backend (pilih salah satu)
+   # Backend (choose one)
    cd ../backend-laravel
    composer install
 
-   # ATAU
+   # OR
    cd ../backend-golang
    go mod download
    ```
 
-3. **Setup Environment**
+3. **Environment Setup**
    ```bash
-   # Copy file environment
+   # Copy environment files
    cp frontend/.env.example frontend/.env.local
    cp backend-laravel/.env.example backend-laravel/.env
    ```
 
-4. **Jalankan Server Development**
+4. **Start Development Servers**
    ```bash
    # Terminal 1: Frontend
    cd frontend
    npm run dev
 
-   # Terminal 2: Smart Contract (opsional)
+   # Terminal 2: Smart Contracts (optional)
    cd smart-contracts
    npx hardhat node
 
-   # Terminal 3: Backend (pilih salah satu)
+   # Terminal 3: Backend (choose one)
    cd backend-laravel
    php artisan serve
 
-   # ATAU
+   # OR
    cd backend-golang
    go run main.go
    ```
 
-5. **Deploy Smart Contract** (Opsional)
+5. **Deploy Smart Contracts** (Optional)
    ```bash
    cd smart-contracts
    npx hardhat run scripts/deploy.js --network sepolia
    ```
 
-## 📁 Struktur Proyek
+## 📁 Project Structure
 
 ```
 kopipay-web3/
-├── frontend/                 # Aplikasi React Next.js
+├── frontend/                 # Next.js React application
 │   ├── src/
-│   │   ├── components/       # Komponen UI yang dapat digunakan ulang
-│   │   ├── pages/           # Halaman Next.js
-│   │   ├── styles/          # Gaya global dan konfigurasi Tailwind
-│   │   └── utils/           # Utilitas Web3 dan helper API
+│   │   ├── components/       # Reusable UI components
+│   │   ├── pages/           # Next.js pages
+│   │   ├── styles/          # Global styles and Tailwind config
+│   │   └── utils/           # Web3 utilities and API helpers
 │   └── package.json
-├── smart-contracts/         # Smart contract Solidity
-│   ├── contracts/           # Source code smart contract
-│   ├── scripts/             # Script deployment
-│   ├── test/                # Test contract
+├── smart-contracts/         # Solidity smart contracts
+│   ├── contracts/           # Smart contract source code
+│   ├── scripts/             # Deployment scripts
+│   ├── test/                # Contract tests
 │   └── hardhat.config.js
-├── backend-laravel/         # Backend Laravel PHP
-│   └── laravel/             # Aplikasi Laravel
-├── backend-golang/          # Backend Go
-│   ├── internal/            # Package internal
+├── backend-laravel/         # Laravel PHP backend
+│   └── laravel/             # Laravel application
+├── backend-golang/          # Go backend
+│   ├── internal/            # Internal packages
 │   └── main.go
 ├── .gitignore
-└── README.md
+├── README.md                # English version
+├── README-ID.md             # Indonesian version
+└── TODO.md
 ```
 
-## 🔧 Konfigurasi
+## 🔧 Configuration
 
-### Variabel Environment Frontend
+### Frontend Environment Variables
 ```env
-NEXT_PUBLIC_CONTRACT_ADDRESS=alamat_contract_anda
-NEXT_PUBLIC_INFURA_PROJECT_ID=id_infura_anda
+NEXT_PUBLIC_CONTRACT_ADDRESS=your_contract_address
+NEXT_PUBLIC_INFURA_PROJECT_ID=your_infura_id
 NEXT_PUBLIC_NETWORK=sepolia
 ```
 
-### Deployment Smart Contract
+### Smart Contract Deployment
 ```javascript
-// Update alamat contract setelah deployment
+// Update contract address after deployment
 const CONTRACT_ADDRESS = "0x...";
 ```
 
 ## 🧪 Testing
 
-### Smart Contract
+### Smart Contracts
 ```bash
 cd smart-contracts
 npx hardhat test
@@ -156,58 +161,58 @@ npm run test
 ```bash
 cd frontend
 npm run build
-# Deploy ke Vercel
+# Deploy to Vercel
 ```
 
-### Smart Contract
+### Smart Contracts
 ```bash
 cd smart-contracts
 npx hardhat run scripts/deploy.js --network mainnet
 ```
 
 ### Backend
-- **Laravel**: Deploy ke Heroku, DigitalOcean, atau AWS
-- **Go**: Deploy ke Google Cloud Run, AWS Lambda, atau Docker
+- **Laravel**: Deploy to Heroku, DigitalOcean, or AWS
+- **Go**: Deploy to Google Cloud Run, AWS Lambda, or Docker
 
-## 🔐 Fitur Keamanan
+## 🔐 Security Features
 
-- **Autentikasi Wallet**: Integrasi MetaMask yang aman
-- **Verifikasi Transaksi**: Validasi transaksi berbasis blockchain
-- **Audit Smart Contract**: Dibangun dengan praktik keamanan terbaik
-- **Validasi Input**: Validasi komprehensif client dan server-side
+- **Wallet Authentication**: Secure MetaMask integration
+- **Transaction Verification**: Blockchain-based transaction validation
+- **Smart Contract Audits**: Built with security best practices
+- **Input Validation**: Comprehensive client and server-side validation
 
-## 🎯 Kasus Penggunaan
+## 🎯 Use Cases
 
-- **Kedai Kopi**: Jual produk kopi spesial secara online
-- **Petani**: Penjualan kopi langsung ke konsumen
-- **Kolektor**: Perdagangan kopi langka dan vintage
-- **Pedagang**: Marketplace multi-vendor untuk produk kopi
+- **Coffee Shops**: Sell specialty coffee products online
+- **Farmers**: Direct-to-consumer coffee sales
+- **Collectors**: Rare and vintage coffee trading
+- **Merchants**: Multi-vendor marketplace for coffee products
 
-## 🤝 Berkontribusi
+## 🤝 Contributing
 
-1. Fork repository ini
-2. Buat branch fitur (`git checkout -b fitur/fitur-hebat`)
-3. Commit perubahan Anda (`git commit -m 'Tambah fitur hebat'`)
-4. Push ke branch (`git push origin fitur/fitur-hebat`)
-5. Buat Pull Request
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
 
-## 📄 Lisensi
+## 📄 License
 
-Proyek ini dilisensikan di bawah Lisensi MIT - lihat file [LICENSE](LICENSE) untuk detailnya.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## 🙏 Ucapan Terima Kasih
+## 🙏 Acknowledgments
 
-- Dibuat dengan ❤️ untuk komunitas Web3
-- Terinspirasi oleh ekosistem commerce terdesentralisasi yang sedang berkembang
-- Terima kasih khusus untuk komunitas Ethereum dan Hardhat
+- Built with ❤️ for the Web3 community
+- Inspired by the growing decentralized commerce ecosystem
+- Special thanks to the Ethereum and Hardhat communities
 
-## 📞 Dukungan
+## 📞 Support
 
-Untuk pertanyaan atau dukungan:
-- Buka issue di GitHub
-- Bergabung dengan komunitas Discord kami
-- Periksa dokumentasi
+For questions or support:
+- Open an issue on GitHub
+- Join our Discord community
+- Check the documentation
 
 ---
 
-**Dibuat dengan ☕ dan Web3**
+**Made with ☕ and Web3**
