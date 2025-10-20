@@ -15,6 +15,32 @@ Marketplace kopi modern yang terdesentralisasi yang dibangun di blockchain Ether
 - **⚡ Real-time**: Status transaksi langsung dan konfirmasi blockchain
 - **🔍 Filter Canggih**: Cari dan filter produk berdasarkan kategori, harga, dan lainnya
 
+## 📸 Screenshots
+
+### Homepage - Halaman Landing
+![KopiPay Homepage](screenshots/homepage.png)
+*Halaman landing utama yang menampilkan produk kopi unggulan dengan desain glass morphism modern.*
+
+### Halaman Produk - Marketplace
+![Halaman Produk](screenshots/products.png)
+*Halaman listing produk dengan kemampuan filter dan pencarian canggih.*
+
+### Detail Produk & Pembayaran
+![Detail Produk](screenshots/product-detail.png)
+*Tampilan produk individual dengan integrasi pembayaran Web3.*
+
+### Modal Pembayaran - Transaksi Web3
+![Modal Pembayaran](screenshots/payment-modal.png)
+*Integrasi MetaMask untuk pembayaran blockchain yang aman.*
+
+### Dashboard Pengguna
+![Dashboard](screenshots/dashboard.png)
+*Riwayat transaksi dan manajemen akun pengguna.*
+
+### Desain Responsive Mobile
+![Tampilan Mobile](screenshots/mobile-view.png)
+*Desain yang sepenuhnya responsive dan dioptimalkan untuk perangkat mobile.*
+
 ## 🏗️ Arsitektur
 
 ### Frontend (Next.js + React)
@@ -120,6 +146,7 @@ kopipay-web3/
 ├── backend-golang/          # Backend Go
 │   ├── internal/            # Package internal
 │   └── main.go
+├── screenshots/             # Screenshot aplikasi
 ├── .gitignore
 ├── README.md                # Versi Inggris
 ├── README-ID.md             # Versi Indonesia

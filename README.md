@@ -15,6 +15,32 @@ A modern, decentralized coffee marketplace built on Ethereum blockchain, featuri
 - **⚡ Real-time**: Live transaction status and blockchain confirmations
 - **🔍 Advanced Filtering**: Search and filter products by category, price, and more
 
+## 📸 Screenshots
+
+### Homepage - Landing Page
+![KopiPay Homepage](screenshots/homepage.png)
+*The main landing page showcasing featured coffee products with modern glass morphism design.*
+
+### Products Page - Marketplace
+![Products Page](screenshots/products.png)
+*Product listing page with advanced filtering and search capabilities.*
+
+### Product Details & Payment
+![Product Detail](screenshots/product-detail.png)
+*Individual product view with Web3 payment integration.*
+
+### Payment Modal - Web3 Transaction
+![Payment Modal](screenshots/payment-modal.png)
+*MetaMask integration for secure blockchain payments.*
+
+### User Dashboard
+![Dashboard](screenshots/dashboard.png)
+*Transaction history and user account management.*
+
+### Mobile Responsive Design
+![Mobile View](screenshots/mobile-view.png)
+*Fully responsive design optimized for mobile devices.*
+
 ## 🏗️ Architecture
 
 ### Frontend (Next.js + React)
@@ -120,6 +146,7 @@ kopipay-web3/
 ├── backend-golang/          # Go backend
 │   ├── internal/            # Internal packages
 │   └── main.go
+├── screenshots/             # Application screenshots
 ├── .gitignore
 ├── README.md                # English version
 ├── README-ID.md             # Indonesian version

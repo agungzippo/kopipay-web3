@@ -1,0 +1,8 @@
+# This file ensures the screenshots directory is tracked by Git
+# Place your application screenshots here:
+# - homepage.png (main landing page)
+# - products.png (product listing page)
+# - product-detail.png (individual product view)
+# - payment-modal.png (Web3 payment interface)
+# - dashboard.png (user transaction dashboard)
+# - mobile-view.png (responsive mobile design)
